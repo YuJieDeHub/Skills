@@ -1,0 +1,4 @@
+interface:
+  display_name: "EBOS 框架通用现场增量更新"
+  short_description: "根据当前或指定 EBOS 项目的模块和部署结构整理现场增量文件"
+  default_prompt: "使用 $ebos-incremental-update 将本次变更的部署文件按现场路径整理到桌面，只保留实际更新文件及其父目录，不生成说明、待确认目录或占位文件。"
